@@ -1,0 +1,77 @@
+/* General page styling */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f3f5f7;
+    color: #263746;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #b51f28;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 38px;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+main {
+    width: 850px;
+    margin: 35px auto;
+}
+
+.intro,
+.step,
+.example {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 28px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #c5cbd1;
+}
+
+/* Tutorial step styling */
+
+h2 {
+    color: #97191f;
+    margin-top: 0;
+}
+
+.step img {
+    display: block;
+    max-width: 100%;
+    margin: 18px auto 0;
+    border: 3px solid #d1d7dc;
+    border-radius: 8px;
+}
+
+/* Embedded video styling */
+
+.video-container {
+    text-align: center;
+    margin-top: 22px;
+}
+
+.video-container iframe {
+    max-width: 100%;
+    border: 5px solid #b51f28;
+    border-radius: 10px;
+}
+
+/* Footer styling */
+
+footer {
+    background-color: #263746;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
